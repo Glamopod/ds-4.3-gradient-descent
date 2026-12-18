@@ -1,0 +1,1 @@
+ want to understand each line of code in this cell what purpose it is solving and how ,so write comment for each line in the current cell
